@@ -17063,6 +17063,15 @@
       "type": "Hike",
       "url": "https://www.strava.com/activities/21146888646",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 11,
+      "name": "Reserva Laguna Nimez",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21156905495",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -33120,6 +33129,15 @@
           "distance": 1306.2,
           "elevation_gain": 95.0,
           "moving_time": 1468.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21156905495"
+          ],
+          "count": 1,
+          "distance": 3284.7,
+          "elevation_gain": 41.0,
+          "moving_time": 3271.0
         }
       },
       "WeightTraining": {
@@ -33625,7 +33643,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:04:14.723790+00:00",
+  "generated_at": "2026-11-28T21:57:24.321689+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",

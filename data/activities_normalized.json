@@ -24646,5 +24646,18 @@
     "start_date_local": "2026-11-27T11:06:03Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 3284.7,
+    "elevation_gain": 41.0,
+    "id": "21156905495",
+    "moving_time": 3271.0,
+    "name": "Reserva Laguna Nimez",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-28T11:19:29Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
