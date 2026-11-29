@@ -24659,5 +24659,18 @@
     "start_date_local": "2026-11-28T11:19:29Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 18033.1,
+    "elevation_gain": 188.0,
+    "id": "21168334025",
+    "moving_time": 5700.0,
+    "name": "Ultima Esperanza Fjord",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T11:12:35Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

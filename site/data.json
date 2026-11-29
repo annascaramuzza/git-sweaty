@@ -17072,6 +17072,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21156905495",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 11,
+      "name": "Ultima Esperanza Fjord",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21168334025",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -32234,6 +32243,15 @@
           "distance": 8905.9,
           "elevation_gain": 79.0,
           "moving_time": 2705.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21168334025"
+          ],
+          "count": 1,
+          "distance": 18033.1,
+          "elevation_gain": 188.0,
+          "moving_time": 5700.0
         }
       },
       "StairStepper": {
@@ -33643,7 +33661,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T21:57:24.321689+00:00",
+  "generated_at": "2026-11-29T21:58:40.199807+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",
