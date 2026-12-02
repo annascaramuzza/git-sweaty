@@ -17081,6 +17081,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21168334025",
       "year": 2026
+    },
+    {
+      "date": "2026-11-30",
+      "hour": 17,
+      "name": "Afternoon Hike",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21194251751",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30073,6 +30082,15 @@
           "distance": 11781.9,
           "elevation_gain": 600.0,
           "moving_time": 13247.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21194251751"
+          ],
+          "count": 1,
+          "distance": 2742.2,
+          "elevation_gain": 97.0,
+          "moving_time": 1775.0
         }
       },
       "Run": {
@@ -33661,7 +33679,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T05:18:26.401100+00:00",
+  "generated_at": "2026-12-02T12:46:26.187028+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",
