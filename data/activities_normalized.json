@@ -24685,5 +24685,31 @@
     "start_date_local": "2026-11-30T17:57:55Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 51718.1,
+    "elevation_gain": 2387.0,
+    "id": "21252181318",
+    "moving_time": 51362.0,
+    "name": "2/3 of the W Trek!",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-01T08:50:47Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 23338.9,
+    "elevation_gain": 1275.0,
+    "id": "21254383746",
+    "moving_time": 24944.0,
+    "name": "Base Torres Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-04T07:18:42Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
