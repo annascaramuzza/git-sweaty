@@ -24711,5 +24711,44 @@
     "start_date_local": "2026-12-04T07:18:42Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 5265.0,
+    "elevation_gain": 390.0,
+    "id": "21262299129",
+    "moving_time": 5227.0,
+    "name": "Cerro Ben\u00edtez",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-06T17:07:25Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 10067.4,
+    "elevation_gain": 61.0,
+    "id": "21267770775",
+    "moving_time": 3134.0,
+    "name": "El Chalt\u00e8n",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T20:17:43Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 8058.5,
+    "elevation_gain": 104.0,
+    "id": "21267770931",
+    "moving_time": 5725.0,
+    "name": "Chorrillo del Salto Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-07T17:05:38Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
