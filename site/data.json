@@ -17139,10 +17139,19 @@
     {
       "date": "2026-12-08",
       "hour": 15,
-      "name": "Afternoon Hike",
+      "name": "Sendero Piedras Blancas",
       "subtype": "Hike",
       "type": "Hike",
       "url": "https://www.strava.com/activities/21280193223",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 8,
+      "name": "Loma del Pliegue Tumbado",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21291150049",
       "year": 2026
     }
   ],
@@ -30190,6 +30199,15 @@
           "distance": 14171.9,
           "elevation_gain": 365.0,
           "moving_time": 10672.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21291150049"
+          ],
+          "count": 1,
+          "distance": 20161.4,
+          "elevation_gain": 1155.0,
+          "moving_time": 20299.0
         }
       },
       "Run": {
@@ -33787,7 +33805,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T01:03:53.775889+00:00",
+  "generated_at": "2026-12-10T05:22:27.160504+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",

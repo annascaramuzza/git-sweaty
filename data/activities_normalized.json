@@ -24757,10 +24757,23 @@
     "elevation_gain": 365.0,
     "id": "21280193223",
     "moving_time": 10672.0,
-    "name": "Afternoon Hike",
+    "name": "Sendero Piedras Blancas",
     "raw_activity_type": "Hike",
     "raw_type": "Hike",
     "start_date_local": "2026-12-08T15:20:28Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 20161.4,
+    "elevation_gain": 1155.0,
+    "id": "21291150049",
+    "moving_time": 20299.0,
+    "name": "Loma del Pliegue Tumbado",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-09T08:51:24Z",
     "type": "Hike",
     "year": 2026
   }
