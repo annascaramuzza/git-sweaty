@@ -17153,6 +17153,15 @@
       "type": "Hike",
       "url": "https://www.strava.com/activities/21291150049",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 7,
+      "name": "Laguna de los Tres Hike",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21300902465",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30208,6 +30217,15 @@
           "distance": 20161.4,
           "elevation_gain": 1155.0,
           "moving_time": 20299.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21300902465"
+          ],
+          "count": 1,
+          "distance": 25935.4,
+          "elevation_gain": 1121.0,
+          "moving_time": 24908.0
         }
       },
       "Run": {
@@ -33805,7 +33823,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:22:27.160504+00:00",
+  "generated_at": "2026-12-11T07:23:04.219964+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",

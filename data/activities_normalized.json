@@ -24776,5 +24776,18 @@
     "start_date_local": "2026-12-09T08:51:24Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 25935.4,
+    "elevation_gain": 1121.0,
+    "id": "21300902465",
+    "moving_time": 24908.0,
+    "name": "Laguna de los Tres Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-10T07:13:12Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
