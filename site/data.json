@@ -17162,6 +17162,15 @@
       "type": "Hike",
       "url": "https://www.strava.com/activities/21300902465",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 9,
+      "name": "Mirador del los C\u00f3ndores",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21309566818",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30226,6 +30235,15 @@
           "distance": 25935.4,
           "elevation_gain": 1121.0,
           "moving_time": 24908.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21309566818"
+          ],
+          "count": 1,
+          "distance": 5425.1,
+          "elevation_gain": 237.0,
+          "moving_time": 6400.0
         }
       },
       "Run": {
@@ -33823,7 +33841,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:23:04.219964+00:00",
+  "generated_at": "2026-12-12T07:19:17.878743+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",
