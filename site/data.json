@@ -17171,6 +17171,24 @@
       "type": "Hike",
       "url": "https://www.strava.com/activities/21309566818",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 5,
+      "name": "Sunrise Hike",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21330737027",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 13,
+      "name": "Last Day of Vacation :(",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21336076899",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30244,6 +30262,15 @@
           "distance": 5425.1,
           "elevation_gain": 237.0,
           "moving_time": 6400.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21330737027"
+          ],
+          "count": 1,
+          "distance": 2908.4,
+          "elevation_gain": 133.0,
+          "moving_time": 2985.0
         }
       },
       "Run": {
@@ -33336,6 +33363,15 @@
           "distance": 3284.7,
           "elevation_gain": 41.0,
           "moving_time": 3271.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21336076899"
+          ],
+          "count": 1,
+          "distance": 9695.7,
+          "elevation_gain": 31.0,
+          "moving_time": 8907.0
         }
       },
       "WeightTraining": {
@@ -33841,7 +33877,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:45:54.566615+00:00",
+  "generated_at": "2026-12-14T05:22:29.000872+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",
