@@ -24828,5 +24828,31 @@
     "start_date_local": "2026-12-13T13:27:39Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21360881758",
+    "moving_time": 4651.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T18:05:28Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 11426.4,
+    "elevation_gain": 0.0,
+    "id": "21360897286",
+    "moving_time": 3790.0,
+    "name": "7 Easy on the Tread",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T16:40:41Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
