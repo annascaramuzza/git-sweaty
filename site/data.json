@@ -17216,6 +17216,33 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21392548302",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 16,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21403261615",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 16,
+      "name": "Afternoon Row",
+      "subtype": "Rowing",
+      "type": "Rowing",
+      "url": "https://www.strava.com/activities/21403462520",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 12,
+      "name": "Lunch Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21413038103",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30300,6 +30327,17 @@
           "moving_time": 2985.0
         }
       },
+      "Rowing": {
+        "2026-12-19": {
+          "activity_ids": [
+            "21403462520"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1820.0
+        }
+      },
       "Run": {
         "2026-01-05": {
           "activity_ids": [
@@ -33417,6 +33455,15 @@
           "distance": 3330.1,
           "elevation_gain": 69.0,
           "moving_time": 2729.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21413038103"
+          ],
+          "count": 1,
+          "distance": 2103.9,
+          "elevation_gain": 22.0,
+          "moving_time": 1677.0
         }
       },
       "WeightTraining": {
@@ -33779,6 +33826,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4651.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21403261615"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3313.0
         }
       },
       "Workout": {
@@ -33931,7 +33987,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T18:58:45.471929+00:00",
+  "generated_at": "2026-12-20T18:58:45.118637+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",
@@ -33965,6 +34021,10 @@
     "Ride": {
       "accent": "#05ffa1",
       "label": "Ride"
+    },
+    "Rowing": {
+      "accent": "#fee440",
+      "label": "Rowing"
     },
     "Run": {
       "accent": "#01cdfe",
@@ -34011,6 +34071,7 @@
     "Kayaking",
     "Pickleball",
     "Ride",
+    "Rowing",
     "Run",
     "StairStepper",
     "Swim",
