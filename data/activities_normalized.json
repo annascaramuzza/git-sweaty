@@ -24906,5 +24906,31 @@
     "start_date_local": "2026-12-20T12:07:31Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21415676023",
+    "moving_time": 4189.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-20T18:32:36Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21415806600",
+    "moving_time": 1460.0,
+    "name": "Evening Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-20T19:47:45Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
