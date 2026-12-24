@@ -17263,12 +17263,30 @@
       "year": 2026
     },
     {
+      "date": "2026-12-21",
+      "hour": 16,
+      "name": "Easy 6 on the Tread",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21447486428",
+      "year": 2026
+    },
+    {
       "date": "2026-12-22",
       "hour": 16,
       "name": "Afternoon Run",
       "subtype": "Run",
       "type": "Run",
       "url": "https://www.strava.com/activities/21439221675",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21447466220",
       "year": 2026
     },
     {
@@ -32570,14 +32588,24 @@
           "elevation_gain": 0.0,
           "moving_time": 3790.0
         },
-        "2026-12-22": {
+        "2026-12-21": {
           "activity_ids": [
-            "21439221675"
+            "21447486428"
           ],
           "count": 1,
-          "distance": 5156.5,
+          "distance": 9978.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3174.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21439221675",
+            "21447466220"
+          ],
+          "count": 2,
+          "distance": 11742.6,
           "elevation_gain": 82.0,
-          "moving_time": 2100.0
+          "moving_time": 4314.0
         },
         "2026-12-23": {
           "activity_ids": [
@@ -34059,7 +34087,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:18:49.785651+00:00",
+  "generated_at": "2026-12-24T20:22:53.386322+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/84620537",
   "repo": "annascaramuzza/git-sweaty",
