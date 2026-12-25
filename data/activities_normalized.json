@@ -24984,5 +24984,31 @@
     "start_date_local": "2026-12-23T10:15:56Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 21248.1,
+    "elevation_gain": 77.6,
+    "id": "21459400929",
+    "moving_time": 4747.0,
+    "name": "Big Sky Resort Skiing",
+    "raw_activity_type": "AlpineSki",
+    "raw_type": "AlpineSki",
+    "start_date_local": "2026-12-24T11:28:48Z",
+    "type": "AlpineSki",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 10171.1,
+    "elevation_gain": 0.0,
+    "id": "21466338601",
+    "moving_time": 3305.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T11:38:29Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
