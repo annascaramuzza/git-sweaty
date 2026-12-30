@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:39:49.160077+00:00",
+  "generated_at": "2026-12-30T23:27:59.613850+00:00",
   "years": {
     "2021": {
       "Run": {
@@ -15354,6 +15354,15 @@
           "distance": 12971.3,
           "elevation_gain": 0.0,
           "moving_time": 4188.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21522300998"
+          ],
+          "count": 1,
+          "distance": 10203.2,
+          "elevation_gain": 0.0,
+          "moving_time": 3321.0
         }
       },
       "StairStepper": {
@@ -16739,6 +16748,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1460.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21522448130"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 704.0
         }
       },
       "Yoga": {
